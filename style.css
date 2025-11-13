@@ -1,0 +1,44 @@
+.container {
+    display: grid;
+    justify-content: space-between;
+    grid-template-columns: repeat(3,1fr);
+    max-width: 400px;
+    gap: 20px;
+    max-height: 400px;
+}
+
+.container button{
+    aspect-ratio: 1;
+}
+
+#reset {
+    padding-top: 50px;
+    padding-left: 22px;
+}
+
+#reset button {
+    background-color: #d3d3d3;
+    margin-left: 155px;
+}
+
+body{
+    
+    padding-left: 390px;
+    background-image: linear-gradient(to right, #662D8C , #ED1E79);
+}
+
+#h1 {
+    font-family:sans-serif;
+    padding-left: 100px;
+}
+
+#draw {
+    font-family: sans-serif;
+    padding-left: 95px;
+}
+
+#win {
+    font-family: sans-serif;
+    padding-left: 85px;
+    
+}
